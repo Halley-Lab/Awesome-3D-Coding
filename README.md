@@ -33,6 +33,7 @@ Papers, benchmarks, and datasets on generating 3D content as editable code, from
 - [Tools](#development-tools)
 - [Related Collections](#related-collections)
 - [Contributing](#contributing)
+- [Community](#community)
 - [Citation](#citation)
 
 </details>
@@ -254,6 +255,16 @@ Dates refer to the linked scoring implementation or evaluation protocol.
 Papers, datasets, tools, and corrections are welcome. See [How to open a pull request](how-to-PR.md) for entry formats and a worked example.
 
 This collection is available under the [MIT License](LICENSE). Linked papers, datasets, and software carry their own terms.
+
+<a name="community"></a>
+
+## 💬 Community
+
+Welcome to join our **3D Coding Hub** WeChat group to discuss 3D coding papers, datasets, and tools.
+
+<p align="left">
+  <img src="assets/wechat-group.png" width="240" alt="3D Coding Hub WeChat group QR code">
+</p>
 
 <a name="citation"></a>
 
