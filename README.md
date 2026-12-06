@@ -14,7 +14,7 @@ Papers, benchmarks, and datasets on generating 3D content as editable code, from
 
 ### 💬 Community
 
-Welcome to join our **3D Coding Hub** WeChat group to discuss 3D coding papers, datasets, and tools.
+Welcome to join our **3D Coding Hub** WeChat group to connect and exchange ideas on all things 3D coding.
 
 <p align="left">
   <img src="assets/wechat-group.png" width="170" alt="3D Coding Hub WeChat group QR code">
