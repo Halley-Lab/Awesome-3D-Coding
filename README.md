@@ -230,7 +230,6 @@ Dates refer to the linked scoring implementation or evaluation protocol.
 
 | Property | Release date | Measure | What the evaluator inspects | Implementation or protocol |
 | --- | --- | --- | --- | --- |
-| **World anomalies** | [2026-11](https://arxiv.org/abs/2611.25543v1) | Auditing success rate, cost, and latency | Recorded trajectories and reports from small VLM explorers that navigate Unreal Engine 5 and Three.js worlds and trigger glitches. A frontier VLM reviews the pooled evidence to identify anomalies; evaluated on WorldAuditBench. | [Efficient Multimodal Agents for Auditing 3D Worlds](https://arxiv.org/abs/2611.25543) |
 | **Interactive behavior** | [2026-06](https://arxiv.org/abs/2606.01869v1) | Verification coverage | Runtime states and transitions observed while the evaluator interacts with the generated scene. | [StateProbe](https://arxiv.org/abs/2606.01869) |
 | **Executability** | [2026-05](https://github.com/gaoypeng/3dcodebench/blob/fe881f4c15b7273aedbccb6725ec98f11f8d18d1/metrics/README.md) | Execution rate | Whether each script completes in the target runtime. | [3DCodeBench scorers](https://github.com/gaoypeng/3dcodebench/blob/main/metrics/README.md) |
 | **Shape** | [2026-05](https://github.com/gaoypeng/3dcodebench/blob/fe881f4c15b7273aedbccb6725ec98f11f8d18d1/metrics/README.md) | Chamfer distance | Distances between points sampled on generated and reference surfaces. | [3DCodeBench scorers](https://github.com/gaoypeng/3dcodebench/blob/main/metrics/README.md) |
