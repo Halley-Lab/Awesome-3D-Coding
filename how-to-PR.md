@@ -31,6 +31,6 @@ For example, the Frontier3DBench row belongs in **Benchmarks → Interactive Wor
 
 1. Fork the repository, create a branch in your fork, and edit the README.
 2. Use GitHub’s Markdown preview to check the row and open the links you added.
-3. Commit the edit and open a pull request against the main branch of [jweihe/Awesome-3D-Coding](https://github.com/jweihe/Awesome-3D-Coding/pulls). Give it a descriptive title such as **Add Frontier3DBench to Interactive Worlds**. In the description, link the primary source and briefly explain the addition or correction.
+3. Commit the edit and open a pull request against the main branch of [Halley-Lab/Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding/pulls). Give it a descriptive title such as **Add Frontier3DBench to Interactive Worlds**. In the description, link the primary source and briefly explain the addition or correction.
 
 If this is your own work, you’re welcome to say so in the pull request.

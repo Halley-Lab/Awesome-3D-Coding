@@ -276,6 +276,6 @@ If you use this collection in your research, you can cite it with the BibTeX ent
   author = {{Awesome-3D-Coding contributors}},
   title  = {{Awesome-3D-Coding}},
   year   = {2026},
-  url    = {https://github.com/jweihe/Awesome-3D-Coding}
+  url    = {https://github.com/Halley-Lab/Awesome-3D-Coding}
 }
 ```
