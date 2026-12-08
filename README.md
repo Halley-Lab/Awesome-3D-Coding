@@ -10,16 +10,6 @@ Papers, benchmarks, and datasets on generating 3D content as editable code, from
   <a href="#evaluation-metrics"><img src="assets/nav-metrics.svg" alt="Metrics" height="30"></a>
 </p>
 
-<a name="community"></a>
-
-### 💬 Community
-
-Welcome to join our **3D Coding Hub** WeChat group to connect and exchange ideas on all things 3D coding.
-
-<p align="left">
-  <img src="assets/wechat-group.png" width="170" alt="3D Coding Hub WeChat group QR code">
-</p>
-
 <details open>
 <summary><strong>🧭 Browse the full collection</strong></summary>
 
@@ -274,7 +264,7 @@ Dates refer to the linked scoring implementation or evaluation protocol.
 
 ## 🤝 Contributing
 
-Papers, datasets, tools, and corrections are welcome. See [How to open a pull request](how-to-PR.md) for entry formats and a worked example.
+Papers, datasets, tools, and corrections are welcome. See [How to open a pull request](how-to-PR.md) for entry formats and a worked example, or join the [community discussion](assets/community.md).
 
 This collection is available under the [MIT License](LICENSE). Linked papers, datasets, and software carry their own terms.
 
