@@ -264,7 +264,7 @@ Dates refer to the linked scoring implementation or evaluation protocol.
 
 ## 🤝 Contributing
 
-Papers, datasets, tools, and corrections are welcome. See [How to open a pull request](how-to-PR.md) for entry formats and a worked example, or join the [community discussion](assets/community.md).
+Papers, datasets, tools, and corrections are welcome. See [How to open a pull request](how-to-PR.md) for entry formats and a worked example, or join our [3D Coding WeChat discussion group](assets/community.md).
 
 This collection is available under the [MIT License](LICENSE). Linked papers, datasets, and software carry their own terms.
 
