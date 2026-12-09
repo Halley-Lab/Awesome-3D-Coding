@@ -13,6 +13,7 @@ Papers, benchmarks, and datasets on generating 3D content as editable code, from
 <details open>
 <summary><strong>🧭 Browse the full collection</strong></summary>
 
+- [Overview](#overview)
 - [Benchmarks](#3d-coding-benchmarks)
   - [Asset Creation and Editing](#asset-creation-and-editing)
   - [Parametric CAD and Assembly](#parametric-cad-and-assembly)
@@ -35,6 +36,21 @@ Papers, benchmarks, and datasets on generating 3D content as editable code, from
 - [Related Collections](#related-collections)
 - [Contributing](#contributing)
 - [Citation](#citation)
+
+</details>
+
+<a name="overview"></a>
+
+## 🗺️ Overview
+
+Methods and benchmarks in this collection, grouped by task and by how each work produces or improves 3D code.
+
+<p align="center"><img src="assets/overview.webp" width="100%" alt="Map of 3D coding methods and benchmarks, grouped into objects and materials, parametric CAD, scenes and layouts, editing and reconstruction, and interactive worlds. Colors mark each approach."></p>
+
+<details>
+<summary><strong>📅 Timeline</strong></summary>
+
+<p align="center"><img src="assets/timeline.webp" width="100%" alt="Timeline of 3D coding methods and benchmarks from 2017 to 2026. Colors mark each approach."></p>
 
 </details>
 
