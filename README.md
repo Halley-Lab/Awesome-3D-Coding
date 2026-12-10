@@ -2,7 +2,10 @@
 
 Papers, benchmarks, and datasets on generating 3D content as editable code, from Blender scenes and parametric CAD parts to interactive Three.js worlds. The collection also covers interfaces for editing the structure of generated models.
 
+> **Monograph & Interactive Explorer:** Explore our full survey diagrams, 8-channel audit across 72 benchmarks, 50 training corpora, and 630+ searchable papers at **[halley-lab.github.io/3d-coding](https://halley-lab.github.io/3d-coding/)**.
+
 <p align="left">
+  <a href="https://halley-lab.github.io/3d-coding/"><img src="assets/nav-project-page.svg" alt="Project Page" height="30"></a>
   <a href="#3d-coding-benchmarks"><img src="assets/nav-benchmarks.svg" alt="Benchmarks" height="30"></a>
   <a href="#datasets-for-3d-code"><img src="assets/nav-datasets.svg" alt="Datasets" height="30"></a>
   <a href="#models-for-3d-code-generation"><img src="assets/nav-models.svg" alt="Methods" height="30"></a>
