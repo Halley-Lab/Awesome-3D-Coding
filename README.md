@@ -2,7 +2,7 @@
 
 Papers, benchmarks, and datasets on generating 3D content as editable code, from Blender scenes and parametric CAD parts to interactive Three.js worlds. The collection also covers interfaces for editing the structure of generated models.
 
-> **Monograph & Interactive Explorer:** Explore our full survey diagrams, 8-channel audit across 72 benchmarks, 50 training corpora, and 630+ searchable papers at **[halley-lab.github.io/3d-coding](https://halley-lab.github.io/3d-coding/)**.
+The [project website](https://halley-lab.github.io/3d-coding/) brings together the figures and a searchable catalog of 71 benchmarks, 50 datasets, and 650 works.
 
 <p align="left">
   <a href="https://halley-lab.github.io/3d-coding/"><img src="assets/nav-project-page.svg" alt="Project Page" height="30"></a>
@@ -12,6 +12,18 @@ Papers, benchmarks, and datasets on generating 3D content as editable code, from
   <a href="#3d-modeling-agents"><img src="assets/nav-agents.svg" alt="Systems" height="30"></a>
   <a href="#evaluation-metrics"><img src="assets/nav-metrics.svg" alt="Metrics" height="30"></a>
 </p>
+
+## Reading guide
+
+| Topic | Where to start |
+| --- | --- |
+| Program representations | [ShapeAssembly](https://arxiv.org/abs/2009.08026) describes furniture with cuboids and attachment rules. [VLMaterial](https://arxiv.org/abs/2501.18623) represents a surface as a shader graph. [Real2Code](https://arxiv.org/abs/2406.08474) expresses how the parts of an object move relative to each other. |
+| Generation, reconstruction and editing | Follow a part from a written brief in [Text2CAD](https://arxiv.org/abs/2409.17106), recover it from dimensioned drawings in [Ortho2CAD](https://arxiv.org/abs/2607.08891), or change one branch of an assembly in [Treellis](https://www.aid-lab.org/treellis). |
+| Learning and search | [cadrille](https://arxiv.org/abs/2505.22914) learns from execution feedback. [MATch](https://doi.org/10.1145/3414685.3417781) follows gradients to fit a material graph to a photograph. [ShapeCoder](https://rkjones4.github.io/shapecoder.html) learns functions that several shapes can share. |
+| Agents and world models | [VIGA](https://arxiv.org/abs/2601.11109) renders a Blender script and uses the image to guide its next edit. [Code World Model](https://arxiv.org/abs/2608.25927) keeps an executable world state across actions and uses it to guide video generation. |
+| Training data | [Fusion 360 Gallery](https://github.com/AutodeskAILab/Fusion360GalleryDataset) records the modeling steps people took to build a part. [3DCodeData](https://huggingface.co/datasets/YipengGao/3DCode) samples Blender assets from procedural generators. |
+| Benchmark design | Compare what actually gets tested. [CADTestBench](https://arxiv.org/abs/2605.07807) queries properties of a solid, [3DCodeEdit](https://arxiv.org/abs/2610.38231) checks a requested edit against matched views, and [WorldCoder-Bench](https://arxiv.org/abs/2606.01869) triggers actions in a running world. |
+| Applications | [Foam-Agent](https://arxiv.org/abs/2505.04997) prepares and runs fluid simulations. [BuildingBlock](https://arxiv.org/abs/2505.04051) turns a building description into an editable layout. [Code2Video](https://showlab.github.io/Code2Video/) writes Python to animate an explanation. |
 
 <details open>
 <summary><strong>🧭 Browse the full collection</strong></summary>
@@ -28,11 +40,13 @@ Papers, benchmarks, and datasets on generating 3D content as editable code, from
   - [Shape to Code](#shape-to-code)
   - [Images and Drawings to Code](#images-and-drawings-to-code)
   - [Shape Program Synthesis](#shape-program-synthesis)
+  - [Differentiable Graphics](#differentiable-graphics)
 - [Modeling Systems](#3d-modeling-agents)
   - [Objects and Articulation](#objects-and-articulation)
   - [Scene Layout and Generation](#scene-layout-and-generation)
   - [Editing and Reconstruction](#editing-and-reconstruction)
   - [World Models and Interaction](#world-models-and-interaction)
+  - [Simulation and Animation](#simulation-and-animation)
 - [Evaluation Metrics](#evaluation-metrics)
 - [Tools](#development-tools)
 - [Related Collections](#related-collections)
@@ -172,6 +186,13 @@ Compare a Blender asset against reference views, test a CAD solid against its de
 | **ShapeAssembly** | [2020-09](https://arxiv.org/abs/2009.08026v1) | SIGGRAPH Asia 2020 | Learned shape representation → assembly program | Generates hierarchical cuboid programs with attachment and symmetry operations. Varying their parameters creates related shapes. | [Paper](https://arxiv.org/abs/2009.08026) · [Code](https://github.com/rkjones4/ShapeAssembly) |
 | **CSGNet** | [2017-12](https://arxiv.org/abs/1712.08290v1) | CVPR 2018 | Shape → constructive solid geometry program | Parses a target shape into primitives and Boolean operations whose execution reconstructs the geometry. | [Project](https://hippogriff.github.io/CSGNet/) |
 
+### Differentiable Graphics
+
+| Method | Release date | Publication | Input → editable representation | What is optimized | Resources |
+| --- | --- | --- | --- | --- | --- |
+| **MATch** | [2020-11](https://doi.org/10.1145/3414685.3417781) | SIGGRAPH Asia 2020 | Material photograph → procedural material graph | Selects a graph from a library, then fits its node parameters by comparing the rendered material with the photograph. | [Paper](https://doi.org/10.1145/3414685.3417781) · [Code](https://github.com/mit-gfx/diffmat) |
+| **DiffVG** | [2020-11](https://doi.org/10.1145/3414685.3417871) | SIGGRAPH Asia 2020 | Raster target → editable vector paths | Backpropagates image-space losses through a rasterizer to adjust Bézier control points and other vector parameters. | [Project](https://people.csail.mit.edu/tzumao/diffvg/) · [Code](https://github.com/BachiLi/diffvg) |
+
 <a name="3d-modeling-agents"></a>
 
 ## 🤖 Modeling Systems
@@ -225,6 +246,13 @@ These systems use code to maintain world state or control interactions in 3D env
 | --- | --- | --- | --- | --- | --- |
 | **AW-0 (Agentic World Action Models)** | [2026-10](https://arxiv.org/abs/2610.30136v1) | arXiv 2026 | Python skill APIs / RoboTwin 2.0 | Jointly predicts reusable Python skill programs, future video, and robot actions. Hybrid execution runs validated programs through perception and control APIs, falling back to predicted action chunks. | [Paper](https://arxiv.org/abs/2610.30136) · [Project](https://agentic-wam.github.io/) · [Code](https://github.com/ZhuoyangLiu2005/agentic-wam) · [Weights](https://huggingface.co/miniFranka/agentic-wam-pretrain-yamego3k-soup-e1) |
 | **Code World Model (CWM)** | [2026-08](https://arxiv.org/abs/2608.25927v1) | arXiv 2026 | Executable world state + MiniMax-H3 | A coding agent updates persistent world state with executable programs. Frame-wise proxies compiled from that state condition a video model to generate visual observations. | [Paper](https://arxiv.org/abs/2608.25927) · [Project](https://buaacyw.github.io/cwm/) · [Inference code](https://github.com/buaacyw/code-world-model) |
+
+### Simulation and Animation
+
+| System | Release date | Publication | Runtime | What the code does | Resources |
+| --- | --- | --- | --- | --- | --- |
+| **Code2Video** | [2025-10](https://arxiv.org/abs/2510.01174v1) | ICML 2026 | Python / Manim | Converts a teaching topic into a storyboard and writes animation code for its scenes. The timing and visual elements can be edited in the program. | [Paper](https://proceedings.mlr.press/v306/chen26bx.html) · [Code](https://github.com/showlab/Code2Video) · [Examples](https://showlab.github.io/Code2Video/) |
+| **Foam-Agent** | [2025-05](https://arxiv.org/abs/2505.04997v1) | arXiv 2025 | OpenFOAM | Builds case files from a fluid-simulation request, runs the solver, and uses errors from execution to repair the setup. | [Paper](https://arxiv.org/abs/2505.04997) · [Code](https://github.com/csml-rpi/Foam-Agent) |
 
 <a name="evaluation-metrics"></a>
 
