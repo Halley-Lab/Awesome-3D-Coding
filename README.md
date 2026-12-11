@@ -4,8 +4,6 @@ An independent open-source collection of papers, benchmarks, datasets, and tools
 
 The collection is paired with the survey paper [*3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications*](https://arxiv.org/abs/2612.17181) and its [project website](https://halley-lab.github.io/3d-coding/).
 
-**Teaser.** 3D coding connects design intent to executable 3D content. Programs encode structure, parameters, appearance, and behavior, can be modified and re-executed, and produce editable geometry, materials, physical motion, or interactive worlds.
-
 The project website brings together the figures and a searchable catalog of 71 benchmarks and 50 datasets.
 
 <p align="left">
@@ -32,6 +30,7 @@ The project website brings together the figures and a searchable catalog of 71 b
   - [Shape to Code](#shape-to-code)
   - [Images and Drawings to Code](#images-and-drawings-to-code)
   - [Shape Program Synthesis](#shape-program-synthesis)
+  - [Procedural Materials](#procedural-materials)
   - [Differentiable Graphics](#differentiable-graphics)
 - [Modeling Systems](#3d-modeling-agents)
   - [Objects and Articulation](#objects-and-articulation)
@@ -84,6 +83,7 @@ Compare a Blender asset against reference views, test a CAD solid against its de
 | **CADBench** | [2026-05](https://arxiv.org/abs/2605.10873v1) | arXiv 2026 | Recover editable CAD from meshes or rendered views. Its 18,000 evaluation samples test geometric fidelity, executability, and program compactness. | [Paper](https://arxiv.org/abs/2605.10873) · [Code](https://github.com/anniedoris/CADBench) · [Dataset](https://huggingface.co/datasets/DeCoDELab/CADBench) |
 | **Text2CAD-Bench** | [2026-05](https://arxiv.org/abs/2605.18430v1) | arXiv 2026 | Generate a part from either a geometric description or procedural instructions. The 600 curated examples span four complexity levels. | [Paper](https://arxiv.org/abs/2605.18430) |
 | **CADGenBench** | [2026-05](https://github.com/huggingface/cadgenbench/commit/4ad74878fc2e3f524fef85ac65a1d990a4d59699) | 2026 release | Build a part from a drawing or edit a supplied STEP file. The scoring engine compares submitted solids with held-out reference geometry, and the baseline generates CAD code. | [Code](https://github.com/huggingface/cadgenbench) · [Leaderboard](https://huggingface.co/spaces/HuggingAI4Engineering/CADGenBench) |
+| **Self-Improving CAD Generation Agents with Finite Element Analysis as Feedback** | [2026-05](https://arxiv.org/abs/2605.17448v1) | arXiv 2026 | Produce an assembled STEP model from an engineering brief. Finite element analysis tests how the assembly responds to specified loads. | [Paper](https://arxiv.org/abs/2605.17448) |
 
 ### Interactive Worlds
 
@@ -154,6 +154,8 @@ Compare a Blender asset against reference views, test a CAD solid against its de
 | **cadrille** | [2025-05](https://arxiv.org/abs/2505.22914v1) | ICLR 2026 | Point cloud, image, or text → CAD code | Trains one model across all three input modalities and refines it using feedback from program execution. | [Paper](https://arxiv.org/abs/2505.22914) · [Code](https://github.com/col14m/cadrille) |
 | **CAD-Recode** | [2024-12](https://arxiv.org/abs/2412.14042v1) | ICCV 2025 | Point cloud → CadQuery Python | Recovers the sketches and extrusions that build a solid. Editing a sketch dimension changes the reconstructed part. | [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Rukhovich_CAD-Recode_Reverse_Engineering_CAD_Code_from_Point_Clouds_ICCV_2025_paper.html) · [Code](https://github.com/filaPro/cad-recode) · [Project](https://cad-recode.github.io/) |
 | **CAD-SIGNet** | [2024-02](https://arxiv.org/abs/2402.17678v1) | CVPR 2024 | Point cloud → sketch-and-extrude sequence | Recovers a design history or proposes several plausible next operations for a partially specified part. | [Paper](https://arxiv.org/abs/2402.17678) · [Project](https://skazizali.com/cadsignet.github.io/) |
+| **GeoCode** | [2022-12](https://arxiv.org/abs/2212.11715v1) | Computer Graphics Forum 2025 | Point cloud or sketch → shape program parameters | Fits a category-specific program to the input. Changing one recovered parameter updates connected parts according to the program’s attachment and symmetry rules. | [Paper](https://arxiv.org/abs/2212.11715) · [Code](https://github.com/threedle/GeoCode) |
+| **UCSG-Net** | [2020-06](https://arxiv.org/abs/2006.09102v1) | NeurIPS 2020 | Shape → constructive solid geometry tree | Learns to choose primitives and Boolean operations from target shapes without ground-truth construction trees. | [Paper](https://arxiv.org/abs/2006.09102) |
 
 <a name="images-and-drawings-to-programs"></a>
 
@@ -167,6 +169,7 @@ Compare a Blender asset against reference views, test a CAD solid against its de
 | **VLMaterial** | [2025-01](https://arxiv.org/abs/2501.18623v1) | ICLR 2025 | Material image → Blender shader program | Predicts Python that builds a procedural material graph, exposing its nodes and parameters for later edits. | [Paper](https://arxiv.org/abs/2501.18623) · [Code](https://github.com/mit-gfx/VLMaterial) |
 | **Img2CAD** | [2024-07](https://arxiv.org/abs/2408.01437v1) | SIGGRAPH Asia 2025 | Image → parametric CAD representation | Predicts the discrete structure of a design first, then estimates its continuous parameters conditioned on that structure. | [Paper](https://arxiv.org/abs/2408.01437) · [Code](https://github.com/qq456cvb/Img2CAD) |
 | **Real2Code** | [2024-06](https://arxiv.org/abs/2406.08474v1) | ICLR 2025 | Object views → joint articulation code | Reconstructs part geometry first. A language model uses oriented part boxes to infer where and how the joints move. | [Paper](https://arxiv.org/abs/2406.08474) · [Project](https://real2code.github.io/) |
+| **PlankAssembly** | [2023-08](https://arxiv.org/abs/2308.05744v1) | ICCV 2023 | Three orthographic drawings → plank assembly program | Recovers the panels and their connections from front, top, and side views, even when some drawn edges are missing. | [Paper](https://arxiv.org/abs/2308.05744) |
 
 ### Shape Program Synthesis
 
@@ -175,13 +178,24 @@ Compare a Blender asset against reference views, test a CAD solid against its de
 | **ShapeCoder** | [2023-05](https://arxiv.org/abs/2305.05661v1) | SIGGRAPH 2023 | Unstructured primitives → reusable shape programs | Learns functions shared across shapes and infers a program for each shape using those functions. | [Project](https://rkjones4.github.io/shapecoder.html) · [Code](https://github.com/rkjones4/shapecoder) |
 | **SkexGen** | [2022-07](https://arxiv.org/abs/2207.04632v1) | ICML 2022 | Latent codes → sketch-and-extrude sequence | Separate codebooks control topology, geometry, and extrusion, so a designer can vary one property across generated solids. | [Paper](https://arxiv.org/abs/2207.04632) · [Code](https://github.com/samxuxiang/SkexGen) |
 | **ShapeMOD** | [2021-04](https://arxiv.org/abs/2104.06392v1) | SIGGRAPH 2021 | Shape programs → reusable macros | Refactors repeated operations across a collection into shared functions, exposing editable parameters such as leg spacing. | [Project](https://rkjones4.github.io/shapeMOD.html) · [Code](https://github.com/rkjones4/ShapeMOD) |
+| **PLAD** | [2020-11](https://arxiv.org/abs/2011.13045v1) | CVPR 2022 | Unlabeled shapes → shape programs | Trains a parser on its own proposed programs. Executing a proposal supplies a shape that is exactly paired with that program for the next training update. | [Paper](https://arxiv.org/abs/2011.13045) · [Code](https://github.com/rkjones4/PLAD) |
 | **ShapeAssembly** | [2020-09](https://arxiv.org/abs/2009.08026v1) | SIGGRAPH Asia 2020 | Learned shape representation → assembly program | Generates hierarchical cuboid programs with attachment and symmetry operations. Varying their parameters creates related shapes. | [Paper](https://arxiv.org/abs/2009.08026) · [Code](https://github.com/rkjones4/ShapeAssembly) |
+| **Learning to Infer and Execute 3D Shape Programs** | [2019-01](https://arxiv.org/abs/1901.02875v1) | ICLR 2019 | Shape → primitives, loops, and symmetry operations | A learned executor reconstructs the shape from the inferred program, letting the parser learn repeated parts from shapes without program annotations. | [Paper](https://arxiv.org/abs/1901.02875) |
 | **CSGNet** | [2017-12](https://arxiv.org/abs/1712.08290v1) | CVPR 2018 | Shape → constructive solid geometry program | Parses a target shape into primitives and Boolean operations whose execution reconstructs the geometry. | [Project](https://hippogriff.github.io/CSGNet/) |
+
+### Procedural Materials
+
+| Method | Release date | Publication | Input → program | Highlight | Resources |
+| --- | --- | --- | --- | --- | --- |
+| **MultiMat** | [2025-09](https://arxiv.org/abs/2509.22151v1) | ICLR 2026 | Intermediate node images and graph tokens → material graph | Uses the rendered output of intermediate nodes to choose the next operation. Constrained search checks that new connections are valid. | [Paper](https://arxiv.org/abs/2509.22151) |
+| **Generating Procedural Materials from Text or Image Prompts** | [2023-04](https://arxiv.org/abs/2304.13172v1) | SIGGRAPH 2023 | Text or reference image → material graphs | Samples several node graphs for the same prompt, giving an artist alternative constructions that can be edited node by node. | [Paper](https://arxiv.org/abs/2304.13172) |
+| **MatFormer** | [2022-07](https://arxiv.org/abs/2207.01044v1) | SIGGRAPH 2022 | Empty or partial graph → material graph | Generates nodes, their parameter values, and the connections between them. Starting from a partial graph lets an artist explore different completions. | [Paper](https://arxiv.org/abs/2207.01044) |
 
 ### Differentiable Graphics
 
 | Method | Release date | Publication | Input → editable representation | What is optimized | Resources |
 | --- | --- | --- | --- | --- | --- |
+| **PyTorchGeoNodes** | [2024-04](https://arxiv.org/abs/2404.10620v1) | CVPR 2025 | Blender geometry nodes → differentiable PyTorch program | Fits a procedural object to observed images by searching over discrete choices and optimizing continuous dimensions with gradients. | [Paper](https://arxiv.org/abs/2404.10620) · [Code](https://github.com/vevenom/pytorchgeonodes) |
 | **MATch** | [2020-11](https://doi.org/10.1145/3414685.3417781) | SIGGRAPH Asia 2020 | Material photograph → procedural material graph | Selects a graph from a library, then fits its node parameters by comparing the rendered material with the photograph. | [Paper](https://doi.org/10.1145/3414685.3417781) · [Code](https://github.com/mit-gfx/diffmat) |
 | **DiffVG** | [2020-11](https://doi.org/10.1145/3414685.3417871) | SIGGRAPH Asia 2020 | Raster target → editable vector paths | Backpropagates image-space losses through a rasterizer to adjust Bézier control points and other vector parameters. | [Project](https://people.csail.mit.edu/tzumao/diffvg/) · [Code](https://github.com/BachiLi/diffvg) |
 
@@ -213,9 +227,12 @@ Compare a Blender asset against reference views, test a CAD solid against its de
 | **SceneWeaver** | [2025-09](https://arxiv.org/abs/2509.20414v1) | NeurIPS 2025 | Blender + Infinigen | Combines a scene planner with an executor and uses feedback on intermediate scenes to revise its construction plan. | [Paper](https://arxiv.org/abs/2509.20414) · [Code](https://github.com/Scene-Weaver/SceneWeaver) |
 | **BuildingBlock** | [2025-05](https://arxiv.org/abs/2505.04051v1) | SIGGRAPH 2025 | JSON rule-based layout + building PCG | Turns a building description into a box-based layout, then an editable hierarchical JSON rule-based layout that building PCG uses to assemble the building. Local edits to boxes or attributes update the corresponding parts. | [Paper](https://arxiv.org/abs/2505.04051) · [Project](https://dreaming-huang.github.io/BuildingBlock-page/) |
 | **The Scene Language** | [2024-10](https://arxiv.org/abs/2410.16770v1) | CVPR 2025 | Scene programs with multiple renderers | Infers a hierarchy of entity functions from text or an image. Words encode each entity’s class and embeddings capture its visual identity. | [Paper](https://arxiv.org/abs/2410.16770) · [Project](https://ai.stanford.edu/~yzzhang/projects/scene-language/) |
+| **Infinigen Indoors** | [2024-06](https://arxiv.org/abs/2406.11824v1) | CVPR 2024 | Blender + scene constraint language | Samples furniture and room geometry procedurally. A solver places the objects under rules such as which surfaces can support them. | [Paper](https://arxiv.org/abs/2406.11824) |
 | **SceneCraft** | [2024-03](https://arxiv.org/abs/2403.01248v1) | ICML 2024 | Blender | Assembles assets from a scene description, checks their spatial relationships, and reuses placement functions across scenes. | [Paper](https://proceedings.mlr.press/v235/hu24g.html) |
 | **Open-Universe Indoor Scene Generation** | [2024-02](https://arxiv.org/abs/2403.09675v1) | arXiv 2024 | Layout DSL + constraint solver | Compiles language into spatial constraints, solves for object poses, and retrieves meshes to populate the layout. | [Paper](https://arxiv.org/abs/2403.09675) |
+| **Holodeck** | [2023-12](https://arxiv.org/abs/2312.09067v1) | CVPR 2024 | AI2-THOR | Turns a room description into a floor plan and spatial constraints, retrieves assets, and solves for placements that satisfy the requested relationships. | [Paper](https://arxiv.org/abs/2312.09067) · [Code](https://github.com/allenai/Holodeck) |
 | **3D-GPT** | [2023-10](https://arxiv.org/abs/2310.12945v1) | 3DV 2025 | Blender + Infinigen | Selects procedural functions, infers their parameters from instructions, and writes Python calls to build the scene. | [Paper](https://arxiv.org/abs/2310.12945) · [Code](https://github.com/Chuny1/3DGPT) |
+| **LayoutGPT** | [2023-05](https://arxiv.org/abs/2305.15393v1) | NeurIPS 2023 | Stylesheet-like layout representation | Writes object sizes, positions, and orientations from a room description. The resulting boxes guide the placement of indoor assets. | [Paper](https://arxiv.org/abs/2305.15393) · [Code](https://github.com/UCSB-AI/LayoutGPT) |
 
 <a name="visual-editing-and-inverse-graphics"></a>
 <a name="human-ai-co-creation"></a>
@@ -238,6 +255,8 @@ These systems use code to maintain world state or control interactions in 3D env
 | --- | --- | --- | --- | --- | --- |
 | **AW-0 (Agentic World Action Models)** | [2026-10](https://arxiv.org/abs/2610.30136v1) | arXiv 2026 | Python skill APIs / RoboTwin 2.0 | Jointly predicts reusable Python skill programs, future video, and robot actions. Hybrid execution runs validated programs through perception and control APIs, falling back to predicted action chunks. | [Paper](https://arxiv.org/abs/2610.30136) · [Project](https://agentic-wam.github.io/) · [Code](https://github.com/ZhuoyangLiu2005/agentic-wam) · [Weights](https://huggingface.co/miniFranka/agentic-wam-pretrain-yamego3k-soup-e1) |
 | **Code World Model (CWM)** | [2026-08](https://arxiv.org/abs/2608.25927v1) | arXiv 2026 | Executable world state + MiniMax-H3 | A coding agent updates persistent world state with executable programs. Frame-wise proxies compiled from that state condition a video model to generate visual observations. | [Paper](https://arxiv.org/abs/2608.25927) · [Project](https://buaacyw.github.io/cwm/) · [Inference code](https://github.com/buaacyw/code-world-model) |
+| **Voyager** | [2023-05](https://arxiv.org/abs/2305.16291v1) | TMLR 2024 | Minecraft / Mineflayer | Writes and tests JavaScript skills in the game. Successful skills enter a library that later programs can call to perform longer tasks. | [Paper](https://arxiv.org/abs/2305.16291) · [Code](https://github.com/MineDojo/Voyager) |
+| **Code as Policies** | [2022-09](https://arxiv.org/abs/2209.07753v1) | ICRA 2023 | Python + robot perception and control APIs | Turns instructions into policies that query object positions and call motion primitives, so a command can react to changes in the scene. | [Paper](https://arxiv.org/abs/2209.07753) |
 
 ### Simulation and Animation
 
@@ -245,6 +264,7 @@ These systems use code to maintain world state or control interactions in 3D env
 | --- | --- | --- | --- | --- | --- |
 | **Code2Video** | [2025-10](https://arxiv.org/abs/2510.01174v1) | ICML 2026 | Python / Manim | Converts a teaching topic into a storyboard and writes animation code for its scenes. The timing and visual elements can be edited in the program. | [Paper](https://proceedings.mlr.press/v306/chen26bx.html) · [Code](https://github.com/showlab/Code2Video) · [Examples](https://showlab.github.io/Code2Video/) |
 | **Foam-Agent** | [2025-05](https://arxiv.org/abs/2505.04997v1) | arXiv 2025 | OpenFOAM | Builds case files from a fluid-simulation request, runs the solver, and uses errors from execution to repair the setup. | [Paper](https://arxiv.org/abs/2505.04997) · [Code](https://github.com/csml-rpi/Foam-Agent) |
+| **RoboGen** | [2023-11](https://arxiv.org/abs/2311.01455v1) | ICML 2024 | Robot simulation | Constructs a task scene and breaks the task into steps. For steps learned by reinforcement learning, it generates reward code tied to the simulated state. | [Paper](https://arxiv.org/abs/2311.01455) · [Code](https://github.com/Genesis-Embodied-AI/RoboGen) |
 
 <a name="evaluation-metrics"></a>
 
