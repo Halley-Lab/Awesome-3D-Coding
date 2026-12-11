@@ -2,6 +2,8 @@
 
 Papers, benchmarks, and datasets on generating 3D content as editable code, from Blender scenes and parametric CAD parts to interactive Three.js worlds. The collection also covers interfaces for editing the structure of generated models.
 
+**Advisor:** Yiwu Zhong, Peking University.
+
 The [project website](https://halley-lab.github.io/3d-coding/) brings together the figures and a searchable catalog of 71 benchmarks, 50 datasets, and 650 works.
 
 <p align="left">
@@ -12,18 +14,6 @@ The [project website](https://halley-lab.github.io/3d-coding/) brings together t
   <a href="#3d-modeling-agents"><img src="assets/nav-agents.svg" alt="Systems" height="30"></a>
   <a href="#evaluation-metrics"><img src="assets/nav-metrics.svg" alt="Metrics" height="30"></a>
 </p>
-
-## Reading guide
-
-| Topic | Where to start |
-| --- | --- |
-| Program representations | [ShapeAssembly](https://arxiv.org/abs/2009.08026) describes furniture with cuboids and attachment rules. [VLMaterial](https://arxiv.org/abs/2501.18623) represents a surface as a shader graph. [Real2Code](https://arxiv.org/abs/2406.08474) expresses how the parts of an object move relative to each other. |
-| Generation, reconstruction and editing | Follow a part from a written brief in [Text2CAD](https://arxiv.org/abs/2409.17106), recover it from dimensioned drawings in [Ortho2CAD](https://arxiv.org/abs/2607.08891), or change one branch of an assembly in [Treellis](https://www.aid-lab.org/treellis). |
-| Learning and search | [cadrille](https://arxiv.org/abs/2505.22914) learns from execution feedback. [MATch](https://doi.org/10.1145/3414685.3417781) follows gradients to fit a material graph to a photograph. [ShapeCoder](https://rkjones4.github.io/shapecoder.html) learns functions that several shapes can share. |
-| Agents and world models | [VIGA](https://arxiv.org/abs/2601.11109) renders a Blender script and uses the image to guide its next edit. [Code World Model](https://arxiv.org/abs/2608.25927) keeps an executable world state across actions and uses it to guide video generation. |
-| Training data | [Fusion 360 Gallery](https://github.com/AutodeskAILab/Fusion360GalleryDataset) records the modeling steps people took to build a part. [3DCodeData](https://huggingface.co/datasets/YipengGao/3DCode) samples Blender assets from procedural generators. |
-| Benchmark design | Compare what actually gets tested. [CADTestBench](https://arxiv.org/abs/2605.07807) queries properties of a solid, [3DCodeEdit](https://arxiv.org/abs/2610.38231) checks a requested edit against matched views, and [WorldCoder-Bench](https://arxiv.org/abs/2606.01869) triggers actions in a running world. |
-| Applications | [Foam-Agent](https://arxiv.org/abs/2505.04997) prepares and runs fluid simulations. [BuildingBlock](https://arxiv.org/abs/2505.04051) turns a building description into an editable layout. [Code2Video](https://showlab.github.io/Code2Video/) writes Python to animate an explanation. |
 
 <details open>
 <summary><strong>🧭 Browse the full collection</strong></summary>
