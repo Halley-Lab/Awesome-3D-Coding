@@ -1,10 +1,12 @@
 <h1 align="center"><img src="assets/cover.png" width="100%" alt="Awesome 3D Coding — a procedural lamp shown as a wireframe and a shaded model"></h1>
 
-Papers, benchmarks, and datasets on generating 3D content as editable code, from Blender scenes and parametric CAD parts to interactive Three.js worlds. The collection also covers interfaces for editing the structure of generated models.
+An independent open-source collection of papers, benchmarks, datasets, and tools for **3D coding**, a paradigm that represents spatial and dynamic content as executable programs. It covers Blender scenes, parametric CAD, procedural geometry, materials, articulated behavior, and interactive worlds, together with interfaces for editing the structure of generated models.
 
-**Advisor:** Yiwu Zhong, Peking University.
+The collection is paired with the survey paper [*3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications*](https://arxiv.org/abs/2612.17181) and its [project website](https://halley-lab.github.io/3d-coding/).
 
-The [project website](https://halley-lab.github.io/3d-coding/) brings together the figures and a searchable catalog of 71 benchmarks, 50 datasets, and 650 works.
+**Teaser.** 3D coding connects design intent to executable 3D content. Programs encode structure, parameters, appearance, and behavior, can be modified and re-executed, and produce editable geometry, materials, physical motion, or interactive worlds.
+
+The project website brings together the figures and a searchable catalog of 71 benchmarks and 50 datasets.
 
 <p align="left">
   <a href="https://halley-lab.github.io/3d-coding/"><img src="assets/nav-project-page.svg" alt="Project Page" height="30"></a>
