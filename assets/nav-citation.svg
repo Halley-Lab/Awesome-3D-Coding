@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" viewBox="0 0 138 34" role="img" aria-label="Cite (BibTeX)">
   <rect x=".5" y=".5" width="137" height="33" rx="8" fill="#f8f6fc" stroke="#dfd9ec"/>
-  <g transform="translate(14 8) scale(.9)" fill="none" stroke="#695b84" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M7 2C4 2 4 4 4 6s0 4-3 4c3 0 3 2 3 4s0 4 3 4M13 2c3 0 3 2 3 4s0 4 3 4c-3 0-3 2-3 4s0 4-3 4"/>
-  </g>
+  <!-- https://www.bibtex.org/favicon.svg -->
+  <svg x="12" y="7" width="20" height="20" viewBox="0 0 64 64">
+    <rect width="64" height="64" rx="8" fill="#1759b0"/><text x="32" y="46" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#ffffff">@</text>
+  </svg>
   <text x="39" y="22" fill="#323844" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">Cite (BibTeX)</text>
 </svg>

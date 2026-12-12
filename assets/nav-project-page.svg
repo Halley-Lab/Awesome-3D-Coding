@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" viewBox="0 0 138 34" role="img" aria-label="Project Page">
   <rect x=".5" y=".5" width="137" height="33" rx="8" fill="#f8f6fc" stroke="#dfd9ec"/>
-  <g transform="translate(14 8) scale(.9)" fill="none" stroke="#695b84" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2a12 12 0 0 1 0 16 12 12 0 0 1 0-16Z"/>
-  </g>
-  <text x="39" y="22" fill="#323844" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">Project Page</text>
+  <!-- Project favicon from https://halley-lab.github.io/3d-coding/ -->
+  <svg x="13" y="7" width="20" height="20" viewBox="0 0 32 32">
+    <rect width="32" height="32" rx="7" fill="#5D2173"/><path d="M7.35 16c0-2.7 2-4.7 4.4-4.7 3.5 0 5 9.4 8.5 9.4 2.4 0 4.4-2 4.4-4.7s-2-4.7-4.4-4.7c-3.5 0-5 9.4-8.5 9.4-2.4 0-4.4-2-4.4-4.7z" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+  </svg>
+  <text x="40" y="22" fill="#323844" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">Project Page</text>
 </svg>

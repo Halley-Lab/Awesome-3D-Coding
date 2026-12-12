@@ -14,17 +14,36 @@
 - **Dec 11, 2026** · Our survey ranked [**#1** on Hugging Face Daily Papers](https://huggingface.co/papers/date/2026-12-11).
 - **Dec 10, 2026** · We released our [survey on arXiv](https://arxiv.org/abs/2612.17181) and a [catalog](https://halley-lab.github.io/3d-coding/#explorer) of **71 benchmarks** and **50 datasets**.
 
-## 🧭 Contents
+<details open>
+<summary><strong>🧭 Browse the full collection</strong></summary>
 
-[Benchmarks](#3d-coding-benchmarks) · [Datasets](#datasets-for-3d-code) · [Methods](#models-for-3d-code-generation) · [Systems](#3d-modeling-agents) · [Metrics](#evaluation-metrics) · [Tools](#development-tools) · [Related collections](#related-collections) · [Contribute](#contributing)
-
-<details>
-<summary>Browse by topic</summary>
-
-- **Benchmarks** · [Asset Creation and Editing](#asset-creation-and-editing) · [Parametric CAD and Assembly](#parametric-cad-and-assembly) · [Interactive Worlds](#interactive-worlds) · [Physics Simulation](#physics-simulation)
-- **Datasets** · [Assets and Scenes](#assets-and-scenes) · [CAD Programs](#cad-programs)
-- **Methods and Representations** · [Text to CAD](#text-to-cad) · [Shape to Code](#shape-to-code) · [Images and Drawings to Code](#images-and-drawings-to-code) · [Shape Program Synthesis](#shape-program-synthesis) · [Sketch Constraints and Assembly](#sketch-constraints-and-assembly) · [Procedural Materials](#procedural-materials) · [Differentiable Graphics](#differentiable-graphics)
-- **Modeling Systems** · [Objects and Articulation](#objects-and-articulation) · [Scene Layout and Generation](#scene-layout-and-generation) · [Editing and Reconstruction](#editing-and-reconstruction) · [World Models and Interaction](#world-models-and-interaction) · [Simulation and Animation](#simulation-and-animation)
+- [Benchmarks](#3d-coding-benchmarks)
+  - [Asset Creation and Editing](#asset-creation-and-editing)
+  - [Parametric CAD and Assembly](#parametric-cad-and-assembly)
+  - [Interactive Worlds](#interactive-worlds)
+  - [Physics Simulation](#physics-simulation)
+- [Datasets](#datasets-for-3d-code)
+  - [Assets and Scenes](#assets-and-scenes)
+  - [CAD Programs](#cad-programs)
+- [Methods and Representations](#models-for-3d-code-generation)
+  - [Text to CAD](#text-to-cad)
+  - [Shape to Code](#shape-to-code)
+  - [Images and Drawings to Code](#images-and-drawings-to-code)
+  - [Shape Program Synthesis](#shape-program-synthesis)
+  - [Sketch Constraints and Assembly](#sketch-constraints-and-assembly)
+  - [Procedural Materials](#procedural-materials)
+  - [Differentiable Graphics](#differentiable-graphics)
+- [Modeling Systems](#3d-modeling-agents)
+  - [Objects and Articulation](#objects-and-articulation)
+  - [Scene Layout and Generation](#scene-layout-and-generation)
+  - [Editing and Reconstruction](#editing-and-reconstruction)
+  - [World Models and Interaction](#world-models-and-interaction)
+  - [Simulation and Animation](#simulation-and-animation)
+- [Evaluation Metrics](#evaluation-metrics)
+- [Tools](#development-tools)
+- [Related Collections](#related-collections)
+- [Contributing](#contributing)
+- [Citation](#citation)
 
 </details>
 
