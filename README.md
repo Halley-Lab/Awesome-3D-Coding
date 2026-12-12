@@ -1,60 +1,36 @@
 <h1 align="center"><img src="assets/cover.png" width="100%" alt="Awesome 3D Coding — a procedural lamp shown as a wireframe and a shaded model"></h1>
 
-An independent open-source collection of papers, benchmarks, datasets, and tools for **3D coding**, a paradigm that represents spatial and dynamic content as executable programs. It covers Blender scenes, parametric CAD, procedural geometry, materials, articulated behavior, and interactive worlds, together with interfaces for editing the structure of generated models.
+<p align="center">Papers and tools for creating 3D models, scenes, and simulations with code.</p>
 
-The collection is paired with the survey paper [*3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications*](https://arxiv.org/abs/2612.17181) and its [project website](https://halley-lab.github.io/3d-coding/).
-
-The project website brings together the figures and a searchable catalog of 71 benchmarks and 50 datasets.
-
-<p align="left">
-  <a href="https://halley-lab.github.io/3d-coding/"><img src="assets/nav-project-page.svg" alt="Project Page" height="30"></a>
-  <a href="#3d-coding-benchmarks"><img src="assets/nav-benchmarks.svg" alt="Benchmarks" height="30"></a>
-  <a href="#datasets-for-3d-code"><img src="assets/nav-datasets.svg" alt="Datasets" height="30"></a>
-  <a href="#models-for-3d-code-generation"><img src="assets/nav-models.svg" alt="Methods" height="30"></a>
-  <a href="#3d-modeling-agents"><img src="assets/nav-agents.svg" alt="Systems" height="30"></a>
-  <a href="#evaluation-metrics"><img src="assets/nav-metrics.svg" alt="Metrics" height="30"></a>
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.17181"><img src="assets/nav-paper.svg" alt="Paper (arXiv)" height="34"></a>
+  <a href="https://halley-lab.github.io/3d-coding/"><img src="assets/nav-project-page.svg" alt="Project Page" height="34"></a>
+  <a href="https://huggingface.co/papers/2612.17181"><img src="assets/nav-hugging-face.svg" alt="Hugging Face" height="34"></a>
+  <a href="#citation"><img src="assets/nav-citation.svg" alt="Cite (BibTeX)" height="34"></a>
 </p>
 
-<details open>
-<summary><strong>🧭 Browse the full collection</strong></summary>
+## 📰 News
 
-- [Benchmarks](#3d-coding-benchmarks)
-  - [Asset Creation and Editing](#asset-creation-and-editing)
-  - [Parametric CAD and Assembly](#parametric-cad-and-assembly)
-  - [Interactive Worlds](#interactive-worlds)
-  - [Physics Simulation](#physics-simulation)
-- [Datasets](#datasets-for-3d-code)
-  - [Assets and Scenes](#assets-and-scenes)
-  - [CAD Programs](#cad-programs)
-- [Methods and Representations](#models-for-3d-code-generation)
-  - [Text to CAD](#text-to-cad)
-  - [Shape to Code](#shape-to-code)
-  - [Images and Drawings to Code](#images-and-drawings-to-code)
-  - [Shape Program Synthesis](#shape-program-synthesis)
-  - [Sketch Constraints and Assembly](#sketch-constraints-and-assembly)
-  - [Procedural Materials](#procedural-materials)
-  - [Differentiable Graphics](#differentiable-graphics)
-- [Modeling Systems](#3d-modeling-agents)
-  - [Objects and Articulation](#objects-and-articulation)
-  - [Scene Layout and Generation](#scene-layout-and-generation)
-  - [Editing and Reconstruction](#editing-and-reconstruction)
-  - [World Models and Interaction](#world-models-and-interaction)
-  - [Simulation and Animation](#simulation-and-animation)
-- [Evaluation Metrics](#evaluation-metrics)
-- [Tools](#development-tools)
-- [Related Collections](#related-collections)
-- [Contributing](#contributing)
-- [Citation](#citation)
+- **Dec 11, 2026** · Our survey ranked [**#1** on Hugging Face Daily Papers](https://huggingface.co/papers/date/2026-12-11).
+- **Dec 10, 2026** · We released our [survey on arXiv](https://arxiv.org/abs/2612.17181) and a [catalog](https://halley-lab.github.io/3d-coding/#explorer) of **71 benchmarks** and **50 datasets**.
+
+## 🧭 Contents
+
+[Benchmarks](#3d-coding-benchmarks) · [Datasets](#datasets-for-3d-code) · [Methods](#models-for-3d-code-generation) · [Systems](#3d-modeling-agents) · [Metrics](#evaluation-metrics) · [Tools](#development-tools) · [Related collections](#related-collections) · [Contribute](#contributing)
+
+<details>
+<summary>Browse by topic</summary>
+
+- **Benchmarks** · [Asset Creation and Editing](#asset-creation-and-editing) · [Parametric CAD and Assembly](#parametric-cad-and-assembly) · [Interactive Worlds](#interactive-worlds) · [Physics Simulation](#physics-simulation)
+- **Datasets** · [Assets and Scenes](#assets-and-scenes) · [CAD Programs](#cad-programs)
+- **Methods and Representations** · [Text to CAD](#text-to-cad) · [Shape to Code](#shape-to-code) · [Images and Drawings to Code](#images-and-drawings-to-code) · [Shape Program Synthesis](#shape-program-synthesis) · [Sketch Constraints and Assembly](#sketch-constraints-and-assembly) · [Procedural Materials](#procedural-materials) · [Differentiable Graphics](#differentiable-graphics)
+- **Modeling Systems** · [Objects and Articulation](#objects-and-articulation) · [Scene Layout and Generation](#scene-layout-and-generation) · [Editing and Reconstruction](#editing-and-reconstruction) · [World Models and Interaction](#world-models-and-interaction) · [Simulation and Animation](#simulation-and-animation)
 
 </details>
 
 <a name="3d-coding-benchmarks"></a>
 
 ## 📏 Benchmarks
-
-*Release date* links to the source for each month. Research papers use the first arXiv submission or the publisher’s online date. Code-only projects and datasets use a documented release or data upload.
-
-Compare a Blender asset against reference views, test a CAD solid against its design brief, or trigger a browser interaction and inspect how the scene responds.
 
 ### Asset Creation and Editing
 
@@ -376,7 +352,9 @@ Dates refer to the linked scoring implementation or evaluation protocol.
 
 ## 🤝 Contributing
 
-Papers, datasets, tools, and corrections are welcome. See [How to open a pull request](how-to-PR.md) for entry formats and a worked example, or join our [3D Coding WeChat discussion group](assets/community.md).
+To add a resource or correct an entry, see the [contribution guide](how-to-PR.md). You can also join the [3D Coding WeChat group](assets/community.md).
+
+*Release date* links point to the first arXiv submission, online publication, software release, or dataset upload.
 
 This collection is available under the [MIT License](LICENSE). Linked papers, datasets, and software carry their own terms.
 
@@ -384,7 +362,30 @@ This collection is available under the [MIT License](LICENSE). Linked papers, da
 
 ## 🔖 Citation
 
-If you use this collection in your research, you can cite it with the BibTeX entry below or import the [citation file](CITATION.cff).
+[**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**](https://arxiv.org/abs/2612.17181)
+
+```bibtex
+@misc{he20263dcodingfoundationsrepresentations,
+  title={3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications},
+  author={Junwei He and Hongbo Ma and Qinfeng Xiao and Jiakui Hu and Heyuan Li and
+          Xiangchen Yin and Meng Luo and Runyi Yang and Liaoyuan Fan and Yapeng Mi and
+          Song Wang and Yanjun Zhao and Yuanhao Su and Xiao Cui and Jie Huang and
+          Zhe Cao and Dubing Chen and Sibo Wang and Shuangkang Fang and
+          Guanting Dong and Guanyu Jiang and Rui Huang and Yiwu Zhong and
+          Xiaoguang Han and Chenfanfu Jiang and Houqiang Li and Ping Luo and
+          Marc Pollefeys and Luc Van Gool},
+  year={2026},
+  eprint={2612.17181},
+  archivePrefix={arXiv},
+  primaryClass={cs.GR},
+  url={https://arxiv.org/abs/2612.17181},
+}
+```
+
+<details>
+<summary>Cite the collection</summary>
+
+[Citation file](CITATION.cff)
 
 ```bibtex
 @misc{awesome3dcoding2026,
@@ -394,3 +395,5 @@ If you use this collection in your research, you can cite it with the BibTeX ent
   url    = {https://github.com/Halley-Lab/Awesome-3D-Coding}
 }
 ```
+
+</details>

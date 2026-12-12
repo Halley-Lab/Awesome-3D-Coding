@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" viewBox="0 0 138 34" role="img" aria-label="Paper (arXiv)">
+  <rect x=".5" y=".5" width="137" height="33" rx="8" fill="#194843" stroke="#194843"/>
+  <g transform="translate(14 8) scale(.9)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9zM10 2v7h7M6.5 12h7m-7 3h5"/>
+  </g>
+  <text x="39" y="22" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">Paper (arXiv)</text>
+</svg>
