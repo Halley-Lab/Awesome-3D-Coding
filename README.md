@@ -54,6 +54,7 @@
 
 | Benchmark | Release date | Publication | Task and evaluation | Resources |
 | --- | --- | --- | --- | --- |
+| **BlenderArena** | [2026-12](https://arxiv.org/abs/2612.19785) | arXiv 2026 | Complete 202 Blender production tasks across 20 tracks. Task-specific checks inspect the final assets for geometry, materials, rigging and downstream usability. | [Paper](https://arxiv.org/abs/2612.19785) · [Code](https://github.com/SeeleAI/BlenderArena) · [Leaderboard](https://www.seeles.ai/research/blender-arena) |
 | **ReWorldBench** | [2026-11](https://arxiv.org/abs/2611.36206v1) | arXiv 2026 | Reconstruct a reference scene in Blender, arrange a fixed set of assets, or edit a scene from instructions. Across 200 cases, the checks cover execution, task fulfillment, visual quality, and physical plausibility. | [Paper](https://arxiv.org/abs/2611.36206) |
 | **SceneWright** | [2026-11](https://arxiv.org/abs/2611.40692v1) | arXiv 2026 | Reconstruct 50 outdoor scenes in Blender code from sparse posed images or a survey video. The 100 tasks are scored against ground-truth scenes for layout, semantic composition, geometry, and appearance. | [Paper](https://arxiv.org/abs/2611.40692) |
 | **BlenderWorld** | [2026-10](https://arxiv.org/abs/2610.23986v1) | arXiv 2026 | Deliver editable Blender projects for 223 creation briefs. Multi-view renders are scored against task-specific criteria and for overall visual quality. | [Paper](https://arxiv.org/abs/2610.23986) · [Code](https://github.com/QwenLM/BlenderWorld) · [Gallery](https://blenderworld.github.io/) |
