@@ -399,6 +399,7 @@ Dates refer to the linked scoring implementation or evaluation protocol.
 | **Infinigen** | [2023-06](https://arxiv.org/abs/2306.09310v1) | Generates Blender assets and scenes from procedural rules. Researchers can reuse its generators to sample variations of the same asset or scene. | [Code](https://github.com/princeton-vl/infinigen) · [Project](https://infinigen.org/) |
 | **CQ-editor** | [2020-05](https://github.com/CadQuery/CQ-editor/releases/tag/0.1) | Provides a graphical debugger for CadQuery. Step through a generated script to see which operation changes a face, edge, or solid. The date is for the stable 0.1 release. | [Code](https://github.com/CadQuery/CQ-editor) |
 | **DiffTaichi** | [2019-10](https://arxiv.org/abs/1910.00935v1) | Differentiates through a physical simulator by generating gradient kernels for its steps and replaying them in reverse, enabling optimization of the simulator’s inputs. | [Paper](https://arxiv.org/abs/1910.00935) |
+| **BotsTest AI Lab** | [2026-12](https://ai.botstest.com/) | Browser-based 3D robotics & physics simulation lab (MuJoCo 4.2.0 WASM, Rapier3D, Cannon-es) with 74 robot models and URDF/MJCF/SDF/USDA/GLB viewer. | [Website](https://ai.botstest.com/) |
 
 <a name="related-collections"></a>
 
